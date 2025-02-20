@@ -18,4 +18,4 @@ catch (err) {
 
 ```
 # Rationale
-There are plenty of UUID validators available. Still, every one 
+There are [plenty](https://www.npmjs.com/search?q=uuid%20validator) of UUID validators available on npm. Still, every one of them
