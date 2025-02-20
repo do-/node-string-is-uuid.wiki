@@ -20,6 +20,6 @@ catch (err) {
 
 ```
 # Rationale
-There are [plenty](https://www.npmjs.com/search?q=uuid%20validator) of UUID validators available on npm. Still, every one of them the author checked out to date is implemented via [regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions), that impose a slight performance overhead. 
+There are [plenty](https://www.npmjs.com/search?q=uuid%20validator) of UUID validators available on npm. Still, every one of them the author checked out to date is implemented via [regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions), that impose a certain performance overhead. 
 
-For example, as [benchmarks](https://github.com/do-/node-string-is-uuid/blob/db864cad6f895b54f7b515bbe216b53a678e2f98/__tests__/perf.js) show, the aforementioned `version ()`'s performance can be improved by 78%.
+For example, as [benchmarks](https://github.com/do-/node-string-is-uuid/blob/db864cad6f895b54f7b515bbe216b53a678e2f98/__tests__/perf.js) show, the aforementioned `version ()`'s latency from `uuid` v.11.1.0 can be reduced by 78%.
