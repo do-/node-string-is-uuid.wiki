@@ -10,9 +10,10 @@ const {isUuid} = require ('string-is-uuid')
 
 try {
   const version = isUuid (presumedUUID)
+  // console.log (`OK, this really is a UUID, ver. #${version}`)
 }
 catch (err) {
-  // report validation error
+  // console.log (err)
 }
 
 ```
