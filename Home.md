@@ -18,3 +18,4 @@ catch (err) {
 
 ```
 # Rationale
+There are plenty of UUID validators available. Still, every one 
